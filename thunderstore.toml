@@ -1,0 +1,22 @@
+[config]
+schemaVersion = "0.0.1"
+
+[package]
+namespace = "LyricLy"
+name = "Overfill_QOL"
+versionNumber = "1.0.0"
+description = "When a liquid container becomes too heavy for its container due to liquid being added to it, tries to keep the item by moving it to another slot instead of dropping it immediately."
+websiteUrl = "https://thunderstore.io"
+containsNsfwContent = false
+
+[package.dependencies]
+BepInEx-BepInExPack = "5.4.2305"
+
+[build]
+icon = "./icon.png"
+readme = "./README.md"
+outdir = "."
+
+[[build.copy]]
+source = "bin/Release/net48/OverfillQOL.dll"
+target = "plugins/"
