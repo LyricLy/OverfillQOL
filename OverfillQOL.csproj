@@ -62,7 +62,6 @@
     <None Remove="images\\**\\*.png;images\\**\\*.jpg;images\\**\\*.jpeg;sounds\\**\\*.wav" />
     <Content Remove="images\\**\\*.png;images\\**\\*.jpg;images\\**\\*.jpeg;sounds\\**\\*.wav" />
     <EmbeddedResource Include="images\\**\\*.png;images\\**\\*.jpg;images\\**\\*.jpeg;sounds\\**\\*.wav" />
-    <EmbeddedResource Include="locales\\EN-com.lyricly.diabetes.json" />
   </ItemGroup>
 
   <PropertyGroup>
