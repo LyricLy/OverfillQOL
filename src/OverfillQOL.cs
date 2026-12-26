@@ -9,7 +9,7 @@ namespace OverfillQOL;
 public class OverfillQOL : BaseUnityPlugin
 {
     public const string Name = "Overfill QOL";
-    public const string Version = "1.0.0";
+    public const string Version = "1.0.1";
     public const string GUID = "com.lyricly.overfillqol";
 
     internal static new ManualLogSource Logger = null!;

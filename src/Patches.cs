@@ -17,7 +17,7 @@ class Patches {
         body = item.GetComponentInParent<Body>();
         container.UnloadItem(item);
         body.AutoPickUpItem(item);
-        if (!body.HoldingItem(item))
+        if (!item.transform.parent)
         {
             List<string> choices = lines[body.charType];
             body.talker.Talk(choices[Random.Range(0, choices.Count)]);

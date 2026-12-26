@@ -4,7 +4,7 @@ schemaVersion = "0.0.1"
 [package]
 namespace = "LyricLy"
 name = "Overfill_QOL"
-versionNumber = "1.0.0"
+versionNumber = "1.0.1"
 description = "When a liquid container becomes too heavy for its container due to liquid being added to it, tries to keep the item by moving it to another slot instead of dropping it immediately."
 websiteUrl = "https://thunderstore.io"
 containsNsfwContent = false
